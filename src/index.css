@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+.container {
+    @apply max-w-[1170px] mx-auto px-4 xl:px-0
+}
+@theme {
+  --font-popins: "Poppins", sans-serif; 
+  --font-inter: "Inter", sans-serif; 
+}
+
+.menu li a, .category a {
+  @apply font-popins text-black text-[16px] font-normal leading-6 relative
+}
+.menu li a::after {
+  @apply absolute content-[''] w-0 h-px bg-[rgba(0,0,0,0.25)]  bottom-[-5px] left-0 duration-500
+}
+.menu li a:hover::after {
+  @apply w-full
+}
+.addresses {
+  @apply font-popins text-[16px] leading-6 font-normal text-[#FAFAFA]
+}
+
+.agree input[type='checkbox']:checked + label span{
+  color: #fff;
+}
+.pay input[type='radio']:checked + label span{
+  background-color: #000;
+  box-shadow: 0px 0px 0px 4px white inset;
+}
+.colors input[type='radio']:checked + label span{
+  border:2px solid #000;
+  box-shadow: 0px 0px 0px 2px white inset;
+}
+.sizes input[type='radio']:checked + label span{
+  border-color: #DB4444;
+  background-color: #DB4444;
+  color: #fff;
+}
+
+.abc {
+    background: #87648B;
+    background: linear-gradient(50deg, rgb(107 70 112) 0%, rgb(141 140 140) 100%);
+}
